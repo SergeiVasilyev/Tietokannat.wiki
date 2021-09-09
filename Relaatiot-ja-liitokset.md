@@ -21,7 +21,7 @@ Tämä on relaatio, jota tavoitellaan. Esimerkiksi asiakkaalla on monta yhteyshe
 
 ![yksi-moneen-liitos](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/3_yksi-moneen-liitos.png)
 
-> Yhdellä asiakkaalla on monta yhteyshenkilöä
+> _Yhdellä asiakkaalla on monta yhteyshenkilöä_
 
 ## Monta-moneen 
 Monta-moneen relaatio on kieletty. Se puretaan kahdeksi yksi-moneen relatioksi uuden tauluun eli ns. välittävän käsitteen avulla.
