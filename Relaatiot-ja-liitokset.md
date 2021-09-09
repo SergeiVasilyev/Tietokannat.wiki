@@ -1,17 +1,34 @@
 # Relaatiot 
 SQL-pohjaisissa tietokannoissa taulut liitetään toisiinsa relaatioiden avulla. Tämän tarkoituksena on varmistaa tietokannan tietojen järkevyys. Tästä käytetään nimitystä eheys (integrity). Tarkkaan ottaen taulujen yhteydessä puhutaan viite-eheydestä (referential integrity). Relaatiot syntyvät ns. normalisoinnin tuloksena (normalization).
 
+Relaatiokaavion tulkinta
+
+![symbolintulkinta](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/6_symbolintulkinta.png)
+
 ## Yksi-yhteen
 Yksi-yhteen relaatio on sallittu, mutta tekee tietokannasta monimutkaisemman kuin olisi tarpeen. Seuraavassa kuvassa yksi-yhteen relaatio.
 
 ![Yksi-yhteen relaatio](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/1_Yksi-yhteen-liitos.png)
+
+> _Yhdellä asiakkaalla on yksi Y-tunnus_
 
 Relaatio poistetaan ja sijoitetaan viiteavain taulun sarakkeet perusavaintauluun
 
 ![purettu yks-yhteen](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/2_purettu_yks-yhteen.png)
 
 ## Yksi-moneen
-Tämä on relaatio, jota tavoitellaan. Esim. asiakkaalla on monta yhteyshenkilöä. Yhteyshenkilöiden tiedot sijoitetaan omaan tauluun ja rivit kytketään asiakkaaseen viiteavainen (foreign key) avulla.
+Tämä on relaatio, jota tavoitellaan. Esimerkiksi asiakkaalla on monta yhteyshenkilöä. Yhteyshenkilöiden tiedot sijoitetaan omaan tauluun ja rivit kytketään asiakkaaseen viiteavaimen (foreign key) avulla.
+
+![yksi-moneen-liitos](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/3_yksi-moneen-liitos.png)
+
+> Yhdellä asiakkaalla on monta yhteyshenkilöä
+
+## Monta-moneen 
+Monta-moneen relaatio on kieletty. Se puretaan kahdeksi yksi-moneen relatioksi uuden tauluun eli ns. välittävän käsitteen avulla.
+
+![ monta-moneen-liitos](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/4_monta-moneen-liitos.png)
+
+
 
 
 
