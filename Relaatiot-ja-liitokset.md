@@ -28,7 +28,9 @@ Monta-moneen relaatio on kieletty. Se puretaan kahdeksi yksi-moneen relatioksi u
 
 ![ monta-moneen-liitos](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/4_monta-moneen-liitos.png)
 
+Seuraavassa kuvassa on esimerkki relaation purkamisesta kahdeksi yksi-moneen relaatioksi:
 
+![valittavakasite](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/5_valittavakasite.png)
 
 
 
