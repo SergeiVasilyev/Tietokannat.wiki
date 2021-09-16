@@ -42,6 +42,13 @@ Seuraavassa kuvassa on esimerkki relaation purkamisesta kahdeksi yksi-moneen rel
 
 ![valittavakasite](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/5_valittavakasite.png)
 
+# Liitokset
+Kun tietokannasta halutaan tehdä kyselyitä (query), on oikean tulosjoukon (result set) saamiseksi kerrottava, millä tavalla taulut liittyvät toisiinsa. Joissakin tietokannan hallintajärjestelmissä relaatioiden perusteella tehdään automaattisesti liitokset eri taulujen välille. Useimmissa tapauksissa ohjelmoija, joka kirjoittaa kyselyä, joutuu määrittelemään liitosehdot käsin vastaamaan käsitemallin relaatioita. Perusliitostyypit ilmenevät seuraavasta taulukosta:
+
+Liitos | Käyttötarkoitus
+Sisäliitos (inner join) | tulosjoukkoon tulevat ne rivit molemmista tauluista, joissa hakukriteeri on sama
+
+
 
 
 
