@@ -77,6 +77,12 @@ Ulkoliitoksia on kolmea eri tyypiä: vasen (left), oikea (right), täydellinen (
 Siinä ensimainitusta (vasemasta) taulusta saataan kaikki rivit ja oikeasta taulusta ne rivit joissa on sama tieto. Esim.
 
 ```sql
+--Joulukorttilista kaikki asiakkaat asiakastaulusta ja yhteyshenkilö-taulusta vastaavat rivit
+
+SELECT asiakas.asiakasnumero, asiakas.yritys, yhteyshenkilo.etunimi, yhteyshenkilo.sukunimi, asiakas.laskutusosoite, asiakas.postinumero, asiakas.postitoimipaikka 
+FROM asiakas 
+LEFT OUTER JOIN yhteyshenkilo ON asiakas.asiakasnumero = yhteyshenkilo.asiakasnumero
+ORDER BY postitoimipaikka 
 
 ```
 
