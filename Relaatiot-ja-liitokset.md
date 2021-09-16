@@ -46,7 +46,39 @@ Seuraavassa kuvassa on esimerkki relaation purkamisesta kahdeksi yksi-moneen rel
 Kun tietokannasta halutaan tehdä kyselyitä (query), on oikean tulosjoukon (result set) saamiseksi kerrottava, millä tavalla taulut liittyvät toisiinsa. Joissakin tietokannan hallintajärjestelmissä relaatioiden perusteella tehdään automaattisesti liitokset eri taulujen välille. Useimmissa tapauksissa ohjelmoija, joka kirjoittaa kyselyä, joutuu määrittelemään liitosehdot käsin vastaamaan käsitemallin relaatioita. Perusliitostyypit ilmenevät seuraavasta taulukosta:
 
 Liitos | Käyttötarkoitus
+-------|--------
 Sisäliitos (inner join) | tulosjoukkoon tulevat ne rivit molemmista tauluista, joissa hakukriteeri on sama
+Ulkoliitos (outer join) | tulosjoukkoon tulee toisesta taulusta kaikki rivit ja toisesta ne, jossa hakuriteeri on sama
+Luonnolinen liitos (natural join) | kuten sisäliitos, mutta kriteerejä ei tarvitse kirjoittaa
+
+## Sisäliitos
+Yleisin ja tärkein taulujen välinen liitos. Tulosjoukkoon tulevat vain rivit, missä märiteltyjen sarakkeiden arvot ovat samat. Seuraavassa koodikatkelmassa on esimerkki vuokraustietokannasta:
+
+```sql
+--Haetaan kaikki asiakkaat, joilla on vuokraus
+
+SELECT
+
+```
+Tulosjoukkoon (result set) tulevat vain niiden asiakkaiden tiedot, joiden asiakasnumero löytyy vuokraus-taulusta.
+
+Saman lopputulokseen pääsee myös perinteisiä ehtoja käyttömällä
+
+
+```sql
+--Haetaan kaikki asiakkaat, joilla on vuokraus
+
+SELECT
+
+```
+
+## Ulkoliitokset
+Ulkoliitoksia on kolmea eri tyypiä: vasen (left), oikea (right), täydellinen (full), ulkoliitos. SQLite tukee kuitenkin ainoastaan vasenta ulkoliitosta.
+Siinä ensimainitusta (vasemasta) taulusta saataan kaikki rivit ja oikeasta taulusta ne rivit joissa on sama tieto. Esim.
+
+```sql
+
+```
 
 
 
