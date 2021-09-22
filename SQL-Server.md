@@ -11,16 +11,19 @@ Tietokannan asennustiedostot löytyvät
 | Instanssinimi | `SQLExpress` |
 | Instanssi-ID | `SQLEXPRESS` |
 | Aakkostus | `Finnish_Swedish_CI_AS` |
+| Autentikaatio | Seka-autentikaatio (mixed-mode), pääkäyttäjä koneen Admin-tunnus |
 | SA:n salasana | Q2werty |
 | Datahakemisto | `C:\Program Files\Microsoft SQL Server\MSSQL15.SQLEXPRESS\MSSQL\Data` |
 | Lokihakemisto | `C:\Program Files\Microsoft SQL Server\MSSQL15.SQLEXPRESS\MSSQL\Data` |
 | Varmistushakemisto | `C:\Program Files\Microsoft SQL Server\MSSQL15.SQLEXPRESS\MSSQL\Backup` |
 
+Tietokannan hallintajärjestelmälle annettiin oikeudet levynhuoltoon ja R-kieli poistettiin käytöstä. Filestream otettiin käyttöön ja sallittiin siihen liittvät etäyhteydet Muutoin köytettiin oletusasetuksia.
 
+## Palomuuri
+SQL Serever instanssi tarvitsee liikenteen sallimisen sen käyttämään TCP-porttiin. Jokaisella instanssilla on oma portti. Ensimäinen instassin portinumero on `1433` Windows Defender palomuuriin luotiin sääntö `SQL Server default instance`
 
-Tietokannan hallintajärjestelmälle annettiin oikeudet levynhuoltoon ja R-kieli poistettiin käytöstä. Muutoin köytettiin oletusasetuksia.
-
-
+# SQL Menegment studio SSMS
+Graafinen hallintatyökalu asennettiin seuraavan hakemistoon: `C:\Program Files (x86)\Microsoft SQL Server Management Studio 18`
 
 
 
