@@ -25,6 +25,12 @@ SQL Serever instanssi tarvitsee liikenteen sallimisen sen käyttämään TCP-por
 # SQL Menegment studio SSMS
 Graafinen hallintatyökalu asennettiin seuraavan hakemistoon: `C:\Program Files (x86)\Microsoft SQL Server Management Studio 18`
 
+## Asetusmuutokset 
+Sovelluskehitystä varten sallitaan tietokannan rakenteiden muuttaminen siten, että dataa sisältävä taulu voidaan tuhota. Asetus löytyy `Tools` - valikosta valinnasta `Options`.
+
+![SQL Server Management studio Designer options](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/Ssms_ZSi2yEYlbU.png)
+
+Poistetaan valinta kohdasta `Prevent saving changes that require table re-creation`
 
 
 
