@@ -31,7 +31,7 @@ WHERE address_street_name Like 'Franklin Ave' AND name LIKE 'Annabel%'
 ```
 ID | Name | License ID | Address number | Address street name | ssn
 ---|---|---|---|---|---
-16371 | Annabel | Miller | 490173 | 103 | Franklin Ave | 318771143
+16371 | Annabel Miller | 490173 | 103 | Franklin Ave | 318771143
 
 
 3.
