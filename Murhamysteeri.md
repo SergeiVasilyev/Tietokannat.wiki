@@ -18,7 +18,10 @@ WHERE address_street_name LIKE 'Northwestern%'
 ```
 
 4919 (Northwestern Dr 4919)
-14887	Morty Schapiro	118009	4919	Northwestern Dr	111564949
+ID | Name | License ID | Address number | Address street name | ssn
+---|---|---|---|---|---
+14887 |	Morty Schapiro | 118009 | 4919 | Northwestern Dr | 111564949
+
 
 2.
 ```          
@@ -26,8 +29,9 @@ SELECT *
 FROM person
 WHERE address_street_name Like 'Franklin Ave' AND name LIKE 'Annabel%'
 ```
-
-16371, Annabel Miller, 490173, 103, Franklin Ave, 318771143
+ID | Name | License ID | Address number | Address street name | ssn
+---|---|---|---|---|---
+16371 | Annabel | Miller | 490173 | 103 | Franklin Ave | 318771143
 
 
 3.
