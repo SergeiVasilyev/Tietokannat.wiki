@@ -21,7 +21,7 @@ FROM person
 WHERE address_street_name LIKE 'Northwestern%'
 ```
 
-> 4919 (Northwestern Dr 4919)
+> Northwestern Dr 4919
 
 ID | Name | License ID | Address number | Address street name | ssn
 ---|---|---|---|---|---
