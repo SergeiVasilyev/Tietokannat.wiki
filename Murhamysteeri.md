@@ -30,7 +30,7 @@ WHERE address_street_name Like 'Franklin Ave' AND name LIKE 'Annabel%'
 16371, Annabel Miller, 490173, 103, Franklin Ave, 318771143
 
 
-3
+3.
 ```
 SELECT *
 FROM interview
@@ -42,7 +42,7 @@ I saw the murder happen, and I recognized the killer from my gym when I was work
 
 
 
-4
+4.
 ```
 SELECT membership_id
 FROM get_fit_now_check_in
@@ -68,59 +68,49 @@ WHERE id LIKE '48Z%' AND membership_status = 'gold'
 ```
 
 id |	person_id |	name |	membership_start_date |	membership_status
-48Z7A |	28819 |	Joe Germuska	20160305	gold
-48Z55 |	67318 |	Jeremy Bowers	20160101	gold
+---|---|---|---|---
+48Z7A |	28819 |	Joe Germuska |	20160305 |	gold
+48Z55 |	67318 |	Jeremy Bowers|	20160101 |	gold
 
 
-
+```
 SELECT drivers_license.id AS license, person.id, name
 FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
 WHERE plate_number LIKE '%H42W%' AND gender = 'male'
+```
 
-license	id	name
-664760	51739	Tushar Chandra
-423327	67318	Jeremy Bowers
+license | id | name
+---|---|---
+664760 | 51739 | Tushar Chandra
+423327 | 67318 | Jeremy Bowers
 
-
+```
 SELECT drivers_license.id AS license, person.id, name
 FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
 WHERE plate_number LIKE '%H42W%' AND gender = 'male' AND person.id IN (28819, 67318)
-license	id	name
-423327	67318	Jeremy Bowers
+```
 
-
+license | id | name
+---|---|---
+423327 | 67318 | Jeremy Bowers
 
 ________________
 Jeremy Bowers
 
-
-
-
-
-SELECT *
-FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
-WHERE name = 'Jeremy Bowers'
-
-id	age	height	eye_color	hair_color	gender	plate_number	car_make	car_model	id	name	license_id	address_number	address_street_name	ssn
-423327	30	70	brown	brown	male	0H42W2	Chevrolet	Spark LS	67318	Jeremy Bowers	423327	530	Washington Pl, Apt 3A	871539279
-
-
-
-
-_________
+```
 SELECT drivers_license.id AS license, person.id, person.name
 FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
 INNER JOIN get_fit_now_member ON person.id = person_id
 INNER JOIN get_fit_now_check_in ON get_fit_now_member.id = membership_id
 WHERE plate_number LIKE '%H42W%' AND gender = 'male' AND membership_id LIKE '48Z%'
+```
 
-_________
+```
 SELECT drivers_license.id AS license, person.id, person.name
 FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
 INNER JOIN get_fit_now_member ON person.id = person_id
 INNER JOIN get_fit_now_check_in ON get_fit_now_member.id = membership_id
 WHERE plate_number LIKE '%H42W%'
-______________
-              
+```
 
               
