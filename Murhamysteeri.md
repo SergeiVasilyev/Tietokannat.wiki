@@ -12,7 +12,7 @@ FROM crime_scene_report
 WHERE city = 'SQL City' AND type = 'murder' AND date = 20180115;
 ```
 
-Security footage shows that there were 2 witnesses. The first witness lives at the last house on "Northwestern Dr". The second witness, named Annabel, lives somewhere on "Franklin Ave".
+> Security footage shows that there were 2 witnesses. The first witness lives at the last house on "Northwestern Dr". The second witness, named Annabel, lives somewhere on "Franklin Ave".
 
 ### 1. Silminnäkijä 1
 ```sql
@@ -44,11 +44,11 @@ SELECT *
 FROM interview
 WHERE person_id = 16371 OR person_id = 14887
 ```
-**Morty Schapiro:**
-I heard a gunshot and then saw a **man** run out. He had a "Get Fit Now Gym" bag. The membership number on the bag started with **"48Z"**. Only **gold **members have those bags. The man got into a car with a plate that included **"H42W"**.
+> **Morty Schapiro:**
+> I heard a gunshot and then saw a **man** run out. He had a "Get Fit Now Gym" bag. The membership number on the bag started with **"48Z"**. Only **gold **members have those bags. The man got into a car with a plate that included **"H42W"**.
 
-**Annabel Miller:**
-I saw the murder happen, and I recognized the killer from my gym when I was working out last week on **January the 9th**.
+> **Annabel Miller:**
+> I saw the murder happen, and I recognized the killer from my gym when I was working out last week on **January the 9th**.
 
 
 ### 4. Saadaan 2 henkilöä
