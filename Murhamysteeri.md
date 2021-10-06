@@ -62,17 +62,12 @@ membership_id | check_in_date |	check_in_time |	check_out_time
 48Z7A	|	20180109 |	1600	|	1730
 48Z55	|	20180109 |	1530	|	1700
 
+tai
 
-### 5.
-```
-SELECT person.id, plate_number
-FROM get_fit_now_check_in, get_fit_now_member, person, drivers_license
-WHERE membership_id = '48Z7A' AND plate_number LIKE '%H42W%'
-```
 ```
 SELECT *
 FROM get_fit_now_member
-WHERE id LIKE '48Z%' AND membership_status = 'gold'
+WHERE id LIKE '48Z%' AND membership_status = 'gold' AND check_in_date = 20180109
 ```
 
 id |	person_id |	name |	membership_start_date |	membership_status
@@ -80,7 +75,7 @@ id |	person_id |	name |	membership_start_date |	membership_status
 48Z7A |	28819 |	Joe Germuska |	20160305 |	gold
 48Z55 |	67318 |	Jeremy Bowers|	20160101 |	gold
 
-### 6.
+### 5.
 ```
 SELECT drivers_license.id AS license, person.id, name
 FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
@@ -92,7 +87,7 @@ license | id | name
 664760 | 51739 | Tushar Chandra
 423327 | 67318 | Jeremy Bowers
 
-### 7.
+### 6.
 ```
 SELECT drivers_license.id AS license, person.id, name
 FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
@@ -108,7 +103,7 @@ Vastaus on Jeremy Bowers
 
 ________________
 
-### Kysely 4-7 yhdessä
+### Kysely 4-6 yhdessä
 
 ```
 SELECT drivers_license.id AS license, person.id, person.name
