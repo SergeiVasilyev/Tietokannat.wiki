@@ -112,15 +112,19 @@ ________________
 
 ```
 SELECT drivers_license.id AS license, person.id, person.name
-FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
+FROM drivers_license 
+INNER JOIN person ON license_id = drivers_license.id
 INNER JOIN get_fit_now_member ON person.id = person_id
 INNER JOIN get_fit_now_check_in ON get_fit_now_member.id = membership_id
 WHERE plate_number LIKE '%H42W%' AND gender = 'male' AND membership_id LIKE '48Z%'
 ```
 
+tai
+
 ```
 SELECT drivers_license.id AS license, person.id, person.name
-FROM drivers_license INNER JOIN person ON license_id = drivers_license.id
+FROM drivers_license 
+INNER JOIN person ON license_id = drivers_license.id
 INNER JOIN get_fit_now_member ON person.id = person_id
 INNER JOIN get_fit_now_check_in ON get_fit_now_member.id = membership_id
 WHERE plate_number LIKE '%H42W%'
