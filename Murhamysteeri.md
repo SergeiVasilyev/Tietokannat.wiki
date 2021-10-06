@@ -52,19 +52,7 @@ I saw the murder happen, and I recognized the killer from my gym when I was work
 
 
 ### 4. Saadaan 2 henkilöä
-```sql
-SELECT membership_id
-FROM get_fit_now_check_in
-WHERE membership_id LIKE '48Z%' AND check_in_date = 20180109
-```
 
-
-membership_id | check_in_date |	check_in_time |	check_out_time
----|---|---|---
-48Z7A	|	20180109 |	1600	|	1730
-48Z55	|	20180109 |	1530	|	1700
-
-tai
 
 ```sql
 SELECT *
