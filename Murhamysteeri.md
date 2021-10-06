@@ -104,8 +104,8 @@ FROM drivers_license
    INNER JOIN person ON license_id = drivers_license.id
    INNER JOIN get_fit_now_member ON person.id = person_id
    INNER JOIN get_fit_now_check_in ON get_fit_now_member.id = membership_id
-WHERE plate_number LIKE '%H42W%'
-   AND gender = 'male'
+WHERE gender = 'male'
+   AND plate_number LIKE '%H42W%'
    AND membership_id LIKE '48Z%'
    AND check_in_date = 20180109
 ```
