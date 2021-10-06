@@ -90,7 +90,7 @@ license | id | name
 423327 | 67318 | Jeremy Bowers
 
 
-Vastaus on Jeremy Bowers
+> Vastaus on **Jeremy Bowers**
 
 ________________
 
