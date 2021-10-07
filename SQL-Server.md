@@ -68,6 +68,25 @@ Sovelluskehitystä varten sallitaan tietokannan rakenteiden muuttaminen siten, e
 
 Poistetaan valinta kohdasta `Prevent saving changes that require table re-creation`
 
+# DBeaver 
+Testidatan syöttämineseen käytetään DBeaver-sovellusta. Se on tarkoitettu monitoimittajaympäristöön ja käyttää `JDBC` - ajureita. Yhteiden muodotuksen yhteydessä se lataa ajurin, jos sitä ei ole aiemmin tietokoneeseen. Setukset ilmenevät seuraavasta kuvasta
+
+![DBeaver config](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/DBeaver%20connection%20configuration.png)
+
+1. Palvelimen IP-osoite tai nimi: paikallisessa koneessa joko `127.0.0.1` tai `localhost`
+2. Palvelimen TCP-portti `1433`
+3. Tietokannan nimi `Vuokraus`
+4. Käyttäjän tunnistamistapa `Windows authentification`
+5. Näytetään kaikki nimivaruudet (schema)
+
+Asetusten tekemisen jälkeen muistettava yhteyden toiminnan testaaminen `Test Connection` -painikkeella.
+
+
+
+
+
+
+
 
 
 
