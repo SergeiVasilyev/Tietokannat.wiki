@@ -96,6 +96,39 @@ license | id | name
     
 ________________
 
+# Murhan tilaajan selvittaminen
+Hetaan Jeremy Bowers kuulustelupöytäkirja
+
+```sql
+SELECT *
+FROM interview
+WHERE person_id = 67318
+```
+> I was hired by a **woman** with a lot of money. I don't know her name but I know she's around **5'5" (65") or 5'7" (67")**. She has **red hair** and she drives a **Tesla Model S**. I know that she attended the **SQL Symphony Concert 3 times in December 2017**.
+
+
+```sql
+SELECT *
+FROM drivers_license
+WHERE gender = 'female'
+   AND car_model = 'Model S'
+   AND car_make = 'Tesla'
+   AND hair_color = 'red'
+   AND height BETWEEN 65 AND 67
+```
+
+id|	age|	height|	eye_color|	hair_color|	gender|	plate_number|	car_make|	car_model
+---|---|---|---|---|---|---|---|---
+202298|	68|	66|	green|	red|	female|	500123|	Tesla|	Model S
+291182|	65|	66|	blue|	red|	female|	08CM64|	Tesla|	Model S
+918773|	48|	65|	black|	red|	female|	917UU3|	Tesla|	Model S
+
+
+
+
+
+__________________________
+
 ### Kysely 4-6 yhdessä
 
 ```sql
