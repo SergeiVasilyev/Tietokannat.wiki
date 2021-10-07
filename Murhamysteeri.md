@@ -125,7 +125,7 @@ id|	age|	height|	eye_color|	hair_color|	gender|	plate_number|	car_make|	car_mode
 
 
 ```sql
-SELECT person.id, person.name, event_name, date, COUNT(person_id) 
+SELECT person.id, person.name, event_name, COUNT(person_id) 
 FROM drivers_license
 	INNER JOIN person ON license_id = drivers_license.id
 	INNER JOIN facebook_event_checkin ON person.id = facebook_event_checkin.person_id
@@ -138,7 +138,9 @@ WHERE gender = 'female'
    AND date BETWEEN 20171201 AND 20171231
    
 ```
-   
+id|	name|	event_name|	COUNT(person_id)
+---|---|---|---
+99716|	Miranda Priestly|	SQL Symphony Concert|	3
    
    
 __________________________
@@ -157,7 +159,7 @@ WHERE gender = 'male'
    AND check_in_date = 20180109
 ```
 
-tai
+toimii myös tämä koodi
 
 ```sql
 SELECT drivers_license.id AS license, person.id, person.name
