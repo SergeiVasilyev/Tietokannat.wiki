@@ -124,9 +124,23 @@ id|	age|	height|	eye_color|	hair_color|	gender|	plate_number|	car_make|	car_mode
 918773|	48|	65|	black|	red|	female|	917UU3|	Tesla|	Model S
 
 
-
-
-
+```sql
+SELECT person.id, person.name, event_name, date, COUNT(person_id) 
+FROM drivers_license
+	INNER JOIN person ON license_id = drivers_license.id
+	INNER JOIN facebook_event_checkin ON person.id = facebook_event_checkin.person_id
+WHERE gender = 'female'
+   AND car_model = 'Model S'
+   AND car_make = 'Tesla'
+   AND hair_color = 'red'
+   AND height BETWEEN 65 AND 67
+   AND event_name = 'SQL Symphony Concert'
+   AND date BETWEEN 20171201 AND 20171231
+   
+```
+   
+   
+   
 __________________________
 
 ### Kysely 4-6 yhdessä
