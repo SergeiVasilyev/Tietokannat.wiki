@@ -19,8 +19,44 @@ Tietokannan asennustiedostot löytyvät
 
 Tietokannan hallintajärjestelmälle annettiin oikeudet levynhuoltoon ja R-kieli poistettiin käytöstä. Filestream otettiin käyttöön ja sallittiin siihen liittvät etäyhteydet Muutoin köytettiin oletusasetuksia.
 
+## SQL server configuratio manager 
+Oletuksena SQL server Express käyttää asetuksia, jotka on tarkoitettu paikalliselle tietokannalle. Jotta kolmannen osapuolen sovelukset voivat käyttää palvelimen tietokantoja, on otettava käyttöön `TCP/IP` ja asettava palvelin kuunteleman porttia 1433.
+
+![SSCM Pääikkuna](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/sql%20server%20config.png)
+
+1. SQL server service:n uudelleen käynnistys 
+2. Palvelimen käyttämät protokollat
+3. Asiakasohjelmistojen protokollat
+Aktivoidaan kaikki protokollat sekä palvelin- että asiakassovelluksiin
+
+![TCP/IP asetukset](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/SSCM%20tcp.png)
+
+Dynamisen portin asetus poistetaan tyhjentämällä Dynamic Ports -kenttä ja kirjoittamalla `1433` TCP Port -kenttään. Asetusmuutoksen jälkeen SQL Server Service on käynnistettävä uudelleen.
+
 ## Palomuuri
 SQL Serever instanssi tarvitsee liikenteen sallimisen sen käyttämään TCP-porttiin. Jokaisella instanssilla on oma portti. Ensimäinen instassin portinumero on `1433` Windows Defender palomuuriin luotiin sääntö `SQL Server default instance`
+
+```
+Name                  : {B6505678-EB4E-4302-A705-B8DDB3A72DB1}
+DisplayName           : SQL Server default instance
+Description           : Salli yhteydet Microsoft SQL Server oletusporttiin TCP-protokollalla
+DisplayGroup          : 
+Group                 : 
+Enabled               : True
+Profile               : Private
+Platform              : {}
+Direction             : Inbound
+Action                : Allow
+EdgeTraversalPolicy   : Block
+LooseSourceMapping    : False
+LocalOnlyMapping      : False
+Owner                 : 
+PrimaryStatus         : OK
+Status                : The rule was parsed successfully from the store. (65536)
+EnforcementStatus     : NotApplicable
+PolicyStoreSource     : PersistentStore
+PolicyStoreSourceType : Local
+```
 
 # SQL Menegment studio SSMS
 Graafinen hallintatyökalu asennettiin seuraavan hakemistoon: `C:\Program Files (x86)\Microsoft SQL Server Management Studio 18`
