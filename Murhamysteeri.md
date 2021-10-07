@@ -141,8 +141,31 @@ WHERE gender = 'female'
 id|	name|	event_name|	COUNT(person_id)
 ---|---|---|---
 99716|	Miranda Priestly|	SQL Symphony Concert|	3
-   
-   
+
+
+### Ratkaisu INTERSECTin kautta
+
+```sql
+SELECT person_id
+FROM facebook_event_checkin
+WHERE event_name = 'SQL Symphony Concert'
+   AND date BETWEEN 20171201 AND 20171231             
+GROUP BY person_id
+HAVING COUNT(person_id) = 3
+
+INTERSECT
+
+SELECT person.id
+FROM drivers_license 
+INNER JOIN person ON drivers_license.id = person.license_id
+WHERE gender = 'female' 
+   AND hair_color = 'red' 
+   AND car_make = 'Tesla' 
+   AND car_model = 'Model S'
+   AND height BETWEEN 65 AND 67
+```
+
+
 __________________________
 
 ### Kysely 4-6 yhdessä
