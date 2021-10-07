@@ -71,7 +71,7 @@ Poistetaan valinta kohdasta `Prevent saving changes that require table re-creati
 # DBeaver 
 Testidatan syöttämineseen käytetään DBeaver-sovellusta. Se on tarkoitettu monitoimittajaympäristöön ja käyttää `JDBC` - ajureita. Yhteiden muodotuksen yhteydessä se lataa ajurin, jos sitä ei ole aiemmin tietokoneeseen. Setukset ilmenevät seuraavasta kuvasta
 
-![DBeaver config](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/DBeaver%20connection%20configuration.png)
+![DBeaver config](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/DBeaver%20connection%20configuration2.png)
 
 1. Palvelimen IP-osoite tai nimi: paikallisessa koneessa joko `127.0.0.1` tai `localhost`
 2. Palvelimen TCP-portti `1433`
