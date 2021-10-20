@@ -29,6 +29,8 @@ Apache portti `8080`
 pgBouncher-portti `6432`  
 ODBC-ajurin hakemisto `C:\Program Files\PostgreSQL\psqlODBC`  
 
+## PGAdmin 4
+
 
 
 
