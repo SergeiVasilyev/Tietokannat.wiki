@@ -12,7 +12,7 @@ Tietokantojen oletusaakkostus (locale) `Finnish, Finland`
 Asetus|Arvo
 ---|---
 Installation Directory| `C:\Program Files\PostgreSQL\10  `
-Server Installation `Directory| C:\Program Files\PostgreSQL\10  `
+Server Installation Directory| `C:\Program Files\PostgreSQL\10  `
 Data Directory| `C:\Program Files\PostgreSQL\10\data  `
 Database Port| `5432  `
 Database Superuser| `postgres  `
@@ -25,6 +25,13 @@ Stack Builder Installation Directory| `C:\Program Files\PostgreSQL\10  `
 ![stack_builder](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/stack_builder_e.png)
 
 ### Stackbuilder komponentit 
+Valitut komponentit:
+* Language pack v.2
+* PGBouncer
+* Slony-I
+* PostGIS v.3
+
+
 Web-palvelun hakemisto `C:\Program Files (x86)\edb\pem\httpd`  
 Apache portti `8080`  
 .NET-ajurien asennushakemisto `C:\Program Files (x86)\PostgreSQL\Npgsql`  
