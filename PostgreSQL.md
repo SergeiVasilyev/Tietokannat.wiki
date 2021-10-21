@@ -40,6 +40,7 @@ Apache portti | `8080`
 .NET-ajurien asennushakemisto | `C:\Program Files (x86)\PostgreSQL\Npgsql`  
 pgBouncher-portti | `6432`  
 ODBC-ajurin hakemisto | `C:\Program Files\PostgreSQL\psqlODBC`  
+JDBC-ajurin hakemisto | `C:\Program Files\PostgreSQL\pgJDBC`  
 
 ## PGAdmin 4
 
