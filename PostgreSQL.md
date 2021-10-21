@@ -36,7 +36,7 @@ JDBC-ajurin pitää käydä lisäämässä käsin, jotta yhteyden muodostus tiet
 
 ![Architect1.png](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/Architect1.png)
 ![Architect2.png](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/Architect2.png)
-![Architect3.png](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/Architect3.png)
+![Architect3.png](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/Architect 3.png)
 ![Architect4.png](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/Architect4.png)
 
 
