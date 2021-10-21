@@ -37,8 +37,8 @@ Asetus|Arvo
 ---|---
 Web-palvelun hakemisto | `C:\Program Files (x86)\edb\pem\httpd`  
 Apache portti | `8080`  
+pgBouncher-portti | `6432` 
 .NET-ajurien asennushakemisto | `C:\Program Files (x86)\PostgreSQL\Npgsql`  
-pgBouncher-portti | `6432`  
 JDBC-ajurin hakemisto | `C:\Program Files (x86)\PostgreSQL\pgJDBC`  
 ODBC-ajurin hakemisto | `C:\Program Files\PostgreSQL\psqlODBC`  
 
