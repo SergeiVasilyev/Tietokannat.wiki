@@ -11,16 +11,16 @@ Tietokantojen oletusaakkostus (locale) `Finnish, Finland`
 
 Asetus|Arvo
 ---|---
-Installation Directory| `C:\Program Files\PostgreSQL\10  `
-Server Installation Directory| `C:\Program Files\PostgreSQL\10  `
-Data Directory| `C:\Program Files\PostgreSQL\10\data  `
-Database Port| `5432  `
-Database Superuser| `postgres  `
-Operating System Account| `NT AUTHORITY\NetworkService  `
-Database Service| `postgresql-x64-10  `
-Command Line Tools Installation Directory| `C:\Program Files\PostgreSQL\10  `
-pgAdmin4 Installation Directory| `C:\Program Files\PostgreSQL\10\pgAdmin 4  `
-Stack Builder Installation Directory| `C:\Program Files\PostgreSQL\10  `
+Installation Directory | `C:\Program Files\PostgreSQL\10  `
+Server Installation Directory | `C:\Program Files\PostgreSQL\10  `
+Data Directory | `C:\Program Files\PostgreSQL\10\data  `
+Database Port | `5432  `
+Database Superuser | `postgres  `
+Operating System Account | `NT AUTHORITY\NetworkService  `
+Database Service | `postgresql-x64-10  `
+Command Line Tools Installation Directory | `C:\Program Files\PostgreSQL\10  `
+pgAdmin4 Installation Directory | `C:\Program Files\PostgreSQL\10\pgAdmin 4  `
+Stack Builder Installation Directory | `C:\Program Files\PostgreSQL\10  `
 
 ![stack_builder](https://github.com/SergeiVasilyev/Tietokannat/blob/main/docs/pics/stack_builder_e.png)
 
@@ -30,13 +30,16 @@ Valitut komponentit:
 * PGBouncer
 * Slony-I
 * PostGIS v.3
+* Apache web server
+* Ajurit (Npgsql, JDBC, ODBC 64)
 
-
-Web-palvelun hakemisto `C:\Program Files (x86)\edb\pem\httpd`  
-Apache portti `8080`  
-.NET-ajurien asennushakemisto `C:\Program Files (x86)\PostgreSQL\Npgsql`  
-pgBouncher-portti `6432`  
-ODBC-ajurin hakemisto `C:\Program Files\PostgreSQL\psqlODBC`  
+Asetus|Arvo
+---|---
+Web-palvelun hakemisto | `C:\Program Files (x86)\edb\pem\httpd`  
+Apache portti | `8080`  
+.NET-ajurien asennushakemisto | `C:\Program Files (x86)\PostgreSQL\Npgsql`  
+pgBouncher-portti | `6432`  
+ODBC-ajurin hakemisto | `C:\Program Files\PostgreSQL\psqlODBC`  
 
 ## PGAdmin 4
 
